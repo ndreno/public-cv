@@ -73,7 +73,8 @@
             "summary": "Conception d'un socle technique unifié pour un fournisseur européen de cloud souverain, garantissant la cohérence, la sécurité et la pérennité des architectures. Responsable des stratégies d'architecture et d'innovation autour des services cloud natifs et de la gouvernance des API.",
             "highlights": [
                 "Définition du standard d'API et accompagnement des équipes vers une conception contract-first, avec la spécification OpenAPI comme source de vérité.",
-                "Architecture de la gateway API en Go et accompagnement de l'équipe qui l'a construite, couche d'authentification et d'autorisation comprise, par la revue de conception et de code.",
+                "Architecture de la gateway API en Go et accompagnement de l'équipe qui l'a construite, couche d'authentification comprise, par la revue de conception et de code.",
+                "Conception et réalisation de la couche d'autorisation IAM à laquelle la gateway délègue ses décisions, avec des permissions modélisées en graphe dans Memgraph.",
                 "Définition d'une architecture cible modulaire et sécurisée pour des services cloud natifs et des offres PaaS, formalisée en ADR, HLD et LLD.",
                 "Accompagnement des équipes dans l'application des bonnes pratiques d'architecture, de sécurité et d'automatisation.",
                 "Animation d'un cadre de gouvernance technique et définition des socles communs au sein du SI.",
@@ -250,7 +251,7 @@
             "logo": "./logos/barbacane_logo.png",
             "startDate": "2026-01",
             "url": "https://github.com/barbacane-dev/barbacane",
-            "description": "Développement d'une gateway API et IA bidirectionnelle open source en Rust, où les spécifications OpenAPI et AsyncAPI sont la seule configuration.",
+            "description": "Développement d'une gateway API open source en Rust, pilotée par les spécifications : OpenAPI et AsyncAPI sont la seule configuration, avec un WAF natif.",
             "highlights": [
                 "Conception du modèle spec-driven : les spécifications sont compilées en artefacts et appliquées comme contrats à l'exécution, sans DSL propriétaire.",
                 "Réalisation du runtime de plugins WebAssembly et de son SDK, avec séparation du control plane et du data plane."
@@ -320,7 +321,6 @@
             "keywords": [
                 "Conception d'API (REST, OpenAPI, AsyncAPI, JSON Schema)",
                 "Gestion d'API (Kong, KrakenD, Azure APIM, Gravitee, Tyk)",
-                "Gateways IA",
                 "Model Context Protocol (MCP)",
                 "Architecture orientée événements",
                 "Apache Kafka",
@@ -389,7 +389,7 @@
                 "SQL (PostgreSQL, MySQL, MariaDB, Oracle)",
                 "NoSQL (MongoDB, DynamoDB, Elasticsearch)",
                 "NewSQL (CockroachDB, ArangoDB)",
-                "Graph (MemGraph)"
+                "Graph (Memgraph)"
             ]
         },
         {
