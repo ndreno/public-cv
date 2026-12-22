@@ -73,7 +73,8 @@
             "summary": "Leading architectural strategies and innovations for a Sovereign Cloud provider, with a focus on open-source solutions and cloud-native services.",
             "highlights": [
                 "Defined the API standard and coached the engineering teams towards contract-first design, with the OpenAPI specification as the source of truth.",
-                "Architected the API gateway in Go and led the team that built it, authentication and authorisation included, through design reviews and code review.",
+                "Architected the API gateway in Go and led the team that built it, authentication included, through design reviews and code review.",
+                "Designed and built the IAM authorisation layer the gateway delegates decisions to, with permissions modelled as a graph in Memgraph.",
                 "Definition of a modular and secure target architecture for cloud-native services and PaaS offerings, written up as ADRs, HLDs and LLDs.",
                 "Streamlining infrastructure and improving service reliability through collaboration with cross-functional teams.",
                 "Driving adoption of scalable, secure, and open-source technologies aligned with industry best practices.",
@@ -248,7 +249,7 @@
             "logo": "./logos/barbacane_logo.png",
             "startDate": "2026-01",
             "url": "https://github.com/barbacane-dev/barbacane",
-            "description": "Building an open source API and bidirectional AI gateway in Rust, where OpenAPI and AsyncAPI specifications are the only configuration.",
+            "description": "Building an open source, spec-driven API gateway in Rust, where OpenAPI and AsyncAPI specifications are the only configuration, with a native WAF.",
             "highlights": [
                 "Designed the spec-driven model: specifications are compiled into artifacts and enforced as contracts at runtime, with no proprietary DSL.",
                 "Built the WebAssembly plugin runtime and its SDK, separating control plane from data plane."
@@ -307,7 +308,6 @@
             "keywords": [
                 "API design (REST, OpenAPI, AsyncAPI, JSON Schema)",
                 "API management (Kong, KrakenD, Azure APIM, Gravitee, Tyk)",
-                "AI gateways",
                 "Model Context Protocol (MCP)",
                 "Event-driven architecture",
                 "Apache Kafka",
@@ -376,7 +376,7 @@
                 "SQL (PostgreSQL, MySQL, MariaDB, Oracle)",
                 "NoSQL (MongoDB, DynamoDB, Elasticsearch)",
                 "NewSQL (CockroachDB, ArangoDB)",
-                "Graph (MemGraph)"
+                "Graph (Memgraph)"
             ]
         },
         {

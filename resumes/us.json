@@ -19,7 +19,7 @@
                 "url": "https://github.com/ndreno"
             }
         ],
-        "summary": "API and distributed systems engineer who designs the contract and then ships it. I have built an API gateway twice: once in Go for a sovereign cloud provider, including its authentication and authorisation layer, and once in Rust as Barbacane, an open source API and AI gateway where OpenAPI and AsyncAPI specifications are the only configuration. I work with LLM coding agents daily under a method I call intentional engineering: intent written before the code, and blocking gates that verify it. Open to relocation to the San Francisco Bay Area or New York."
+        "summary": "API and distributed systems engineer who designs the contract and then ships it. I have built an API gateway twice: once in Go for a sovereign cloud provider, along with the graph-based authorisation layer behind it, and once in Rust as Barbacane, an open source API gateway where OpenAPI and AsyncAPI specifications are the only configuration. I work with LLM coding agents daily under a method I call intentional engineering: intent written before the code, and blocking gates that verify it. I have worked across financial services, the public sector, sovereign cloud, retail, energy and higher education. Open to relocation to the San Francisco Bay Area or New York."
     },
     "work": [
         {
@@ -32,6 +32,7 @@
             "highlights": [
                 "Lead architect for an enterprise platform spanning network, datacentre, cloud, container platform, IAM, PKI, observability and cybersecurity.",
                 "Own the technical strategy and the design documents behind it: ADRs, LLDs and the HLD, reviewed in Git and validated in CI.",
+                "Built the platform's chat agent: a self-hosted LLM behind Open WebUI, and an MCP server in Python whose tools read NetBox and the cluster, and whose only write is a pull request that a human merges.",
                 "Designed and bootstrapped the container platform on bare metal: RKE2 and Rancher, GitOps reconciliation with ArgoCD, Cilium and MetalLB.",
                 "Shipped a Kubernetes operator in Go provisioning S3 tenants, buckets and credentials from custom resources.",
                 "Introduced a spec-driven method where coding agents run under the same blocking gates as the team.",
@@ -39,6 +40,9 @@
                 "Open source contributions to OpenStack Ironic, Metal3, Warpgate and the NetBox OpenTofu provider."
             ],
             "technologies": [
+                "Python",
+                "MCP",
+                "Open WebUI",
                 "RKE2",
                 "Rancher",
                 "ArgoCD",
@@ -66,7 +70,8 @@
             "summary": "Leading architectural strategies and innovations for a Sovereign Cloud provider, with a focus on open-source solutions and cloud-native services.",
             "highlights": [
                 "Defined the API standard and moved the engineering teams to contract-first design, with the OpenAPI specification as the source of truth.",
-                "Architected the API gateway in Go and led the team that built it, authentication and authorisation included, through design reviews and code review.",
+                "Architected the API gateway in Go and led the team that built it, authentication included, through design reviews and code review.",
+                "Designed and built the IAM authorisation layer the gateway delegates decisions to, with permissions modelled as a graph in Memgraph.",
                 "Set the modular, secure target architecture for cloud-native and PaaS offerings, and contributed to SecNumCloud qualification.",
                 "Streamlined infrastructure and improved service reliability working across cross-functional teams."
             ],
@@ -134,6 +139,28 @@
             ]
         },
         {
+            "company": "Qard",
+            "position": "Engineering Advisor",
+            "location": "Paris, France",
+            "logo": "./logos/qard_logo.jpeg",
+            "startDate": "2021-02",
+            "endDate": "2025-01",
+            "summary": "Advisory role held alongside my main engagements, mentoring the engineering team and shaping the technical strategy of a fintech company.",
+            "highlights": [
+                "Advised the engineering team on the design and delivery of financial products.",
+                "Guided scalable API development and system architecture for secure, high-performance platforms.",
+                "Contributed to technical strategy and system integration decisions."
+            ],
+            "technologies": [
+                "PHP",
+                "AWS",
+                "GCP",
+                "S3",
+                "Notion",
+                "Gitlab"
+            ]
+        },
+        {
             "company": "University of Auckland",
             "position": "Digital Solution Architect",
             "location": "Auckland, NZ",
@@ -173,7 +200,7 @@
             ]
         },
         {
-            "company": "Deposits and Consignments Fund",
+            "company": "Caisse des Dépôts",
             "position": "Software Engineer",
             "location": "Bordeaux, France",
             "startDate": "2009-09",
@@ -194,7 +221,7 @@
             "logo": "./logos/barbacane_logo.png",
             "startDate": "2026-01",
             "url": "https://github.com/barbacane-dev/barbacane",
-            "description": "Building an open source API and bidirectional AI gateway in Rust, where OpenAPI and AsyncAPI specifications are the only configuration.",
+            "description": "Building an open source, spec-driven API gateway in Rust, where OpenAPI and AsyncAPI specifications are the only configuration, with a native WAF.",
             "highlights": [
                 "Designed the spec-driven model: specifications are compiled into artifacts and enforced as contracts at runtime, with no proprietary DSL.",
                 "Built the WebAssembly plugin runtime and its SDK, separating control plane from data plane."
@@ -221,7 +248,6 @@
             "keywords": [
                 "API design (REST, OpenAPI, AsyncAPI, JSON Schema)",
                 "API management (Kong, KrakenD, Azure APIM, Gravitee, Tyk)",
-                "AI gateways",
                 "Model Context Protocol (MCP)",
                 "Event-driven architecture",
                 "Apache Kafka"
@@ -230,7 +256,7 @@
         {
             "name": "Programming & Frameworks",
             "keywords": [
-                "Python (Django)",
+                "Python (Django, pytest, MCP servers)",
                 "Rust",
                 "Golang",
                 "WebAssembly (WASM)",
