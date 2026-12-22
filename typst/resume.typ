@@ -19,6 +19,7 @@
 #let certifications = data.at("certificates", default: ())
 #let references = data.at("references", default: ())
 #let interests = data.at("interests", default: ())
+#let publications = data.at("publications", default: ())
 
 // --- Brand Colors ---
 #let navy = rgb("#041214")
@@ -336,6 +337,26 @@
       line(length: 100%, stroke: 0.5pt + light-gray)
       v(3pt)
     }
+  }
+}
+
+// --- Publications and talks ---
+#if publications.len() > 0 {
+  [== Publications and Talks]
+
+  for pub in publications {
+    text(size: 10pt, weight: 600, fill: navy, pub.at("name", default: ""))
+    linebreak()
+    text(size: 8pt, fill: color-gray, {
+      pub.at("publisher", default: "")
+      if "releaseDate" in pub { [ · #format-date(pub.releaseDate)] }
+      if "url" in pub { [ · #link(pub.url)[#pub.url.replace("https://", "")]] }
+    })
+    if "summary" in pub and pub.summary != "" {
+      linebreak()
+      text(size: 8.5pt, pub.summary)
+    }
+    v(5pt)
   }
 }
 

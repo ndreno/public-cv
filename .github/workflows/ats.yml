@@ -29,15 +29,20 @@ jobs:
             | tar -xJ --strip-components=1 -C /usr/local/bin typst-x86_64-unknown-linux-musl/typst
           typst --version
 
-      - name: Render the US resume
-        run: npm run build:pdf
+      - name: Render the US resumes
+        run: |
+          for r in resumes/us*.json; do
+            node scripts/build-pdf.mjs "$r" "build/$(basename "$r" .json).pdf"
+          done
 
       - name: Check every open application
         run: |
           status=0
           for job in jobs/*.json; do
-            echo "::group::$job"
-            node scripts/ats-check.mjs resumes/us.json "$job" build/us.pdf || status=1
+            # A posting names the resume variant it is checked against; the default is us.json.
+            resume=$(jq -r '.resume // "resumes/us.json"' "$job")
+            echo "::group::$job ($resume)"
+            node scripts/ats-check.mjs "$resume" "$job" "build/$(basename "$resume" .json).pdf" || status=1
             echo "::endgroup::"
           done
           exit $status
@@ -47,4 +52,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: resume-us-pdf
-          path: build/us.pdf
+          path: build/us*.pdf

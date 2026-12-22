@@ -61,5 +61,6 @@ deterministic:
   lists its `must_have` and `nice_to_have` terms. A missing required term fails
   the build.
 
-Add a posting by dropping a new file in `jobs/`. CI checks the resume against all
-of them on every change.
+Add a posting by dropping a new file in `jobs/`. A posting names the resume variant
+it is checked against in `resume`, defaulting to `resumes/us.json`. CI renders every
+`resumes/us*.json` and checks each posting against its variant on every change.
