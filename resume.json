@@ -194,6 +194,7 @@
             "summary": "Conception et pilotage des architectures digitales orientées clients, accompagnant la transformation cloud et l'innovation d'un grand groupe énergétique.",
             "highlights": [
                 "Conception d'architectures cloud natives pour les plateformes B2C, applications mobiles et intégrations IoT sur AWS.",
+                "Architecture de la migration de tout l'annuaire clients B2C, 12 millions de clients, vers la suite OpenAM.",
                 "Pilotage d'évaluations techniques et de POC pour la gestion d'API (Kong, Gravitee, Tyk) et les plateformes de données modernes (Kafka, CockroachDB).",
                 "Promotion de la culture DevOps via la création d'une 'CI/CD Factory' basée sur Jenkins, Docker, Rancher et Ansible.",
                 "Rôle d'animateur agile, promouvant Scrum, TDD/BDD et les principes de Domain-Driven Design."
@@ -209,7 +210,7 @@
             "summary": "Conception et mise en œuvre d'une plateforme nationale de formation (CPF) pour 42 millions d'utilisateurs, tout en modernisant les systèmes existants.",
             "highlights": [
                 "Urbanisation du SI autour d'une architecture REST composée de plus de 10 applications.",
-                "Implémentation de composants techniques clés, dont Spring Batch, et d'une plateforme IAM basée sur OpenAM et OpenDJ.",
+                "Implémentation de composants techniques clés, dont Spring Batch et la gestion des identités sur Red Hat Directory Server (LDAP).",
                 "Encadrement des processus agiles en tant que Scrum Master, avec mise en place d'une chaîne CI/CD complète (Jenkins, Maven, SonarQube, Jira).",
                 "Accompagnement du Product Owner dans la planification et la gestion des ressources internes et externes."
             ]
