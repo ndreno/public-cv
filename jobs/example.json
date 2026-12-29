@@ -1,0 +1,43 @@
+{
+    "company": "Example",
+    "title": "Staff Software Engineer, Platform",
+    "url": "https://example.com/jobs/staff-software-engineer-platform",
+    "location": "Remote",
+    "must_have": [
+        "API",
+        "distributed systems",
+        "architecture",
+        "Python",
+        "Go",
+        "Rust",
+        "Kubernetes",
+        "PostgreSQL",
+        "technical strategy",
+        "mentor"
+    ],
+    "nice_to_have": [
+        "AWS",
+        "Azure",
+        "Prometheus",
+        "Grafana",
+        "OpenAPI",
+        "gateway",
+        "authentication",
+        "authorisation",
+        "observability",
+        "platform",
+        "cross-functional",
+        "design document"
+    ],
+    "synonyms": {
+        "Go": ["Golang"],
+        "Kubernetes": ["K8s"],
+        "PostgreSQL": ["Postgres"],
+        "authorisation": ["authorization", "authz"],
+        "authentication": ["authn"],
+        "distributed systems": ["distributed system"],
+        "technical strategy": ["technical strategies"],
+        "design document": ["design documents", "ADR", "LLD", "HLD"],
+        "observability": ["OpenTelemetry"]
+    }
+}

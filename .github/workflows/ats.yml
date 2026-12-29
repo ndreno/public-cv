@@ -35,7 +35,7 @@ jobs:
             node scripts/build-pdf.mjs "$r" "build/$(basename "$r" .json).pdf"
           done
 
-      - name: Check every open application
+      - name: Check each posting
         run: |
           status=0
           for job in jobs/*.json; do
