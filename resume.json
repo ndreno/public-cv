@@ -250,7 +250,6 @@
                 "Founder & CTO"
             ],
             "logo": "./logos/barbacane_logo.png",
-            "startDate": "2026-01",
             "url": "https://github.com/barbacane-dev/barbacane",
             "description": "Développement d'une gateway API open source en Rust, pilotée par les spécifications : OpenAPI et AsyncAPI sont la seule configuration, avec un WAF natif.",
             "highlights": [
