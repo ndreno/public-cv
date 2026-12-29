@@ -179,7 +179,7 @@
             "summary": "Modernisation des plateformes numériques et des solutions d'intégration pour la principale université de Nouvelle-Zélande, en s'appuyant sur les technologies cloud natives et l'analyse de données avancée.",
             "highlights": [
                 "Conception d'un Data Hub temps réel sur AWS (Kafka, Elasticsearch, ECS, Fargate) pour centraliser les données de l'université.",
-                "Refonte de la plateforme de diffusion vidéo pour 85+ pétaoctets de contenu via AWS S3, CloudFront et Lambda.",
+                "Pilotage de la refonte de la plateforme vidéo des cours en huit semaines environ, quand le COVID-19 a basculé tout l'enseignement en ligne : d'une capacité on-premise dimensionnée pour une fraction des étudiants à AWS S3, CloudFront et Lambda, pour 85+ pétaoctets de contenu servis dans le monde.",
                 "Modernisation de la plateforme IAM avec AWS Cognito (OAuth2.0/OIDC) et rénovation de la couche de gestion d'API avec Kong Enterprise.",
                 "Mise en place de modèles 'Integration By Convention' basés sur Kafka et des fonctions serverless, réduisant la dépendance aux ESB traditionnels."
             ]
