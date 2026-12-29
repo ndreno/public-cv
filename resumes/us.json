@@ -184,6 +184,7 @@
             "summary": "Led the architecture of digital solutions for customer-facing platforms, driving cloud adoption and innovation for a major energy provider.",
             "highlights": [
                 "Designed cloud-native architectures for B2C digital platforms, mobile apps and IoT integrations on AWS.",
+                "Architected the migration of the entire B2C customer directory, 12 million customers, to the OpenAM suite.",
                 "Led technical evaluations and proofs of concept for API management (Kong, Gravitee, Tyk) and data platforms (Kafka, CockroachDB).",
                 "Established a CI/CD factory with Jenkins, Docker, Rancher and Ansible, and coached teams on Scrum, TDD/BDD and DDD."
             ]
@@ -196,7 +197,7 @@
             "endDate": "2016-03",
             "summary": "Architected and implemented the national CPF training platform, sized for 42 million users, while modernising the legacy estate around it.",
             "highlights": [
-                "Urbanised an information system of more than ten applications around REST services, with an IAM platform on OpenAM and OpenDJ.",
+                "Urbanised an information system of more than ten applications around REST services, with identity management on Red Hat Directory Server (LDAP).",
                 "Ran the delivery as Scrum Master, with a full CI/CD pipeline on Jenkins, Maven and SonarQube."
             ]
         },

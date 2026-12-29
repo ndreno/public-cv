@@ -192,6 +192,7 @@
             "summary": "Led the architecture of digital solutions for customer-facing platforms, driving cloud adoption and innovation for a major energy provider.",
             "highlights": [
                 "Designed cloud-native architectures for B2C digital platforms, mobile apps, and IoT integrations on AWS.",
+                "Architected the migration of the entire B2C customer directory, 12 million customers, to the OpenAM suite.",
                 "Led technical evaluations and proof-of-concepts for API Management (Kong, Gravitee, Tyk) and modern data platforms (Kafka, CockroachDB).",
                 "Championed DevOps culture by establishing a 'CI/CD Factory' using Jenkins, Docker, Rancher, and Ansible.",
                 "Acted as an Agile coach, promoting Scrum, TDD/BDD, and Domain-Driven Design practices within the engineering teams."
@@ -207,7 +208,7 @@
             "summary": "Architected and implemented a national training platform (CPF) for the French Ministry of Work, targeting 42 million users, while modernising legacy systems.",
             "highlights": [
                 "Designed a modern IS urbanisation with 10+ applications, centered around a REST services architecture.",
-                "Implemented key technical components including Spring Batch, and an IAM platform based on OpenAM and OpenDJ.",
+                "Implemented key technical components, including Spring Batch and identity management on Red Hat Directory Server (LDAP).",
                 "Led agile processes as a Scrum Master, establishing a full CI/CD pipeline with Jenkins, Maven, SonarQube, and Jira.",
                 "Guided the product owner in milestone planning and resource allocation across internal and external teams."
             ]
