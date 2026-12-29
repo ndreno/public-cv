@@ -97,6 +97,7 @@
             "highlights": [
                 "Owned the transversal API technical strategy for a fast-growing e-commerce platform, led the API chapter and mentored engineers on API-first design and DDD.",
                 "Architected a three-layered API strategy across experience, process and system tiers, on a Python and Django codebase with Go services.",
+                "Designed event-driven systems with the teams, using patterns such as CQRS and sagas.",
                 "Modernised the API management and developer portal tooling."
             ],
             "technologies": [
